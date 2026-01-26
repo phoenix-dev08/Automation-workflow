@@ -21,13 +21,6 @@ Perfect for developers building:
 
 ---
 
-# 🔍 Live Examples & Demos (With Image Previews)
-
-## 🟦 All React Flow Examples  
-🔗 https://visualflow.dev/
-
----
-
 ## 🟩 New Drag & Drop Workflow Builder (Paid)  
 🔗 https://check-automate.vercel.app/
 
@@ -94,34 +87,7 @@ Perfect for developers building:
 
 ---
 
-## 🟣 Prosp (Cold Outreach Automation Flow)  
-🔗 https://prosp.ai/
-
-![Prosp Flow](https://github.com/Azim-Ahmed/Automation-workflow/assets/67516192/f70e29da-3215-4164-9a6f-01dfe72276ac)
-
----
-
-## 🟡 GraphFlow (JSON → Flow Visualizer)  
-🔗 https://graphflow-amber.vercel.app/
-
-![GraphFlow](https://github.com/Azim-Ahmed/Automation-workflow/assets/67516192/ff772940-1df9-4a09-8b7a-276c0dbff2ca)
-
----
-
-## 🎤 VoiceFlow Clone (Chatbot Builder)  
-🔗 https://voiceflow-two.vercel.app/
-
-![Voiceflow Clone](https://github.com/Azim-Ahmed/Automation-workflow/assets/67516192/6321949d-f9ab-457d-8d05-323b1c91f789)
-
----
-
-## 🎛️ Dynamic Handles (Advanced Node System)  
-![Dynamic Handles](https://github.com/Azim-Ahmed/Automation-workflow/assets/67516192/c113f343-88d1-4c0a-ba6c-904b69767204)
-
----
-
-# 🧠 SEO Keyword Boost  
-*(Optimized to help this repo rank on Google + GitHub Search)*
+# 🧠 SEO Keyword Boost 
 
 ```
 react flow examples, reactflow automation, reactflow builder,
@@ -146,34 +112,7 @@ Need **custom automation workflows**, UI engines, AI agents, or enterprise-grade
 ✔️ Real‑time drag & drop apps  
 ✔️ JSON-driven flow renderers  
 
-📩 Email: `azimaahmed36+reactflow+github@gmail.com`  
-💬 Discord: https://discord.com/invite/zh72eGKk3N  
-🌐 Portfolio: https://visualflow.dev  
+📩 Email: `phoenixdev72@gmail.com`  
 
 ---
 
-# ☕ Support My Work  
-<a href="https://www.buymeacoffee.com/azimahmed" target="_blank">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="60">
-</a>
-
----
-
-# ⭐ Want More Examples?  
-Just open an issue with your requirements.  
-I can build **custom, premium, or open-source ReactFlow solutions** tailored to your project.
-
-
-
-
-react flow developer, reactflow expert, reactflow automation builder, workflow builder react,
-visual scripting in react, react node editor examples, automation flow ui design,
-best reactflow examples 2025, open source workflow builder, dynamic node editor react,
-elkjs workflow layout, reactflow designer templates, chatbot flow engine react,
-drag and drop ui builder react, json workflow renderer reactflow, low-code flow editor react,
-reactflow ui components, reactflow advanced examples, reactflow portfolio, node ui graph builder,
-react graph visualization examples, react flowchart builder, react pipeline builder,
-reactflow multi-node routing, reactflow conditional logic ui, workflow editor react project,
-reactflow customization tutorial, reactflow custom edge examples, reactflow drag handle system,
-automation dashboard react, visual graph editor react, reactflow paid components,
-new reactflow examples 2025, react automation ui, automation diagram in reactflow
